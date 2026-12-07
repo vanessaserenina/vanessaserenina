@@ -1,6 +1,8 @@
 # Hi, I'm Vanessa Serenina Prawirayasa
 
-I'm a third-year Artificial Intelligence Engineering student at Xiamen University Malaysia. I build applied ML systems and AI-assisted tools, with a focus on evaluating models and making their outputs easy to review and use.
+I'm a third-year Artificial Intelligence Engineering student at Xiamen University Malaysia. I build software and AI systems, including machine learning and deep learning projects.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/vanessa-prawirayasa/)
 
 ## Featured projects
 
