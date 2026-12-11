@@ -6,10 +6,6 @@ I'm a third-year Artificial Intelligence Engineering student at Xiamen Universit
 
 [Featured projects](#featured-projects) · [Tools I work with](#tools-i-work-with) · [Recognition](#recognition)
 
-## Project walkthrough
-
-Follow a customer order through **Pinessa Copilot**. The [workspace tour](https://github.com/vanessaserenina/pinessa-copilot#-workspace-tour) shows how someone on the sales team checks the AI-extracted order details against the original message, confirms the order, and sees which stock was reserved. The [pilot report](https://github.com/vanessaserenina/pinessa-copilot/blob/main/docs/stage-10-intake-pilot.md) explains what the intake test uncovered and how it changed the review step.
-
 ## Featured projects
 
 | Project | What I built |
